@@ -1,4 +1,4 @@
-**Mug naming convention**
+**Mug naming convention**\
 FE Folders:\
 Name and Identifier (Optional Description) {Creators}\
 Crossover Characters;\
